@@ -3,6 +3,11 @@ site_name: Terraform Modules Documentation
 
 nav:
   - Home: index.md
+  - Modules:
+      - EC2: modules/ec2.md
+      - Security Group: modules/security-group.md
+      - S3: modules/s3.md
+      - VPC: modules/vpc.md
 
 plugins:
   - techdocs-core
