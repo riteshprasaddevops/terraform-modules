@@ -1,0 +1,12 @@
+
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: aws-infrastructure
+  description: AWS infrastructure provisioning system
+  tags:
+    - aws
+    - terraform
+spec:
+  owner: user:default/riteshprasaddevops
+  domain: infrastructure
