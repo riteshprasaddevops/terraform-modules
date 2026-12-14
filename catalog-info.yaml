@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: terraform-modules
+  description: Terraform modules for AWS infrastructure
+  annotations:
+    github.com/project-slug: riteshprasaddevops/terraform-modules
+  tags:
+    - terraform
+    - aws
+    - devops
+spec:
+  type: library
+  lifecycle: experimental
+  owner: user:default/guest
