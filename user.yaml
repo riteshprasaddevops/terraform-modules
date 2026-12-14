@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: riteshprasaddevops
+  annotations:
+    github.com/user-id: "352870813"
+spec:
+  profile:
+    displayName: Ritesh
+  memberOf: []
