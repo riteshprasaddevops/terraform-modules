@@ -1,0 +1,8 @@
+
+site_name: Terraform Modules Documentation
+
+nav:
+  - Home: index.md
+
+plugins:
+  - techdocs-core

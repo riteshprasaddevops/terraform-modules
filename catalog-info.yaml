@@ -5,6 +5,7 @@ metadata:
   description: Terraform modules for AWS infrastructure
   annotations:
     github.com/project-slug: riteshprasaddevops/terraform-modules
+    backstage.io/techdocs-ref: dir:.
     
   tags:
     - terraform
