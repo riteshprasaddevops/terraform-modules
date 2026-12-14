@@ -1,0 +1,12 @@
+
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: infrastructure
+  description: Infrastructure and cloud engineering domain
+  tags:
+    - aws
+    - devops
+    - terraform
+spec:
+  owner: user:default/riteshprasaddevops
