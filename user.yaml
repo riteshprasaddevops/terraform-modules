@@ -4,6 +4,7 @@ metadata:
   name: riteshprasaddevops
   annotations:
     github.com/user-id: "U_kgDOFQhhnQ"
+    backstage.io/techdocs-ref: value
 spec:
   profile:
     displayName: Ritesh
